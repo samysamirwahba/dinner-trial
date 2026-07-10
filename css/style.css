@@ -152,3 +152,12 @@ button {
     oklch(63.7% 0.237 25.331)
   );
 }
+.bg-red{
+  background: linear-gradient(to right, oklch(70.5% .213 47.604), oklch(63.7% .237 25.331) );
+  border-color: transparent;
+}
+.bg-baba{
+  background-color: #FFF9EB;
+  
+}
+
